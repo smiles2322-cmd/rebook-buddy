@@ -1,0 +1,9 @@
+{
+  "appId": "com.rebookbuddy.app",
+  "appName": "Rebook Buddy",
+  "webDir": "dist",
+  "ios": {
+    "contentInset": "never",
+    "backgroundColor": "#0f1420"
+  }
+}
