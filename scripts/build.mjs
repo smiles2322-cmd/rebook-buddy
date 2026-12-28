@@ -1,4 +1,4 @@
-// Copies Tammy's Rebook Buddy web app (www/) plus the legal pages into dist/ for Vercel and for the offline Capacitor iOS bundle.
+// Copies the Rebook Buddy web app (www/) plus the legal pages into dist/ for Vercel and for the offline Capacitor iOS bundle.
 import fs from 'node:fs';
 import path from 'node:path';
 const root = path.resolve(new URL('..', import.meta.url).pathname);
